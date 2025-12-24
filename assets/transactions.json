@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Coffee",
+    "category": "Food & Drinks",
+    "amount": -120.0,
+    "date": "2025-01-10T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Salary",
+    "category": "Income",
+    "amount": 45000.0,
+    "date": "2025-01-01T09:00:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Uber Ride",
+    "category": "Transport",
+    "amount": -300.0,
+    "date": "2025-01-09T18:30:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Grocery Shopping",
+    "category": "Home",
+    "amount": -2500.0,
+    "date": "2025-01-15T14:20:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Freelance Work",
+    "category": "Income",
+    "amount": 12000.0,
+    "date": "2025-01-20T11:00:00Z"
+  }
+]
